@@ -1,0 +1,293 @@
+/* Reset cơ bản */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #eaf4fc; /* nền xanh nhạt */
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header */
+header {
+  background: #4a90e2; /* xanh biển */
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 1.8em;
+  margin-bottom: 10px;
+}
+
+/* Menu điều hướng */
+nav {
+  margin-top: 10px;
+  text-align: center;
+}
+
+nav a {
+  text-decoration: none; /* bỏ gạch chân */
+  color: white; /* chữ trắng */
+  font-weight: bold;
+  margin: 0 20px;
+  font-size: 1.1em;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #f5a623; /* cam khi hover */
+}
+
+/* Nội dung chính */
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 30px;
+}
+
+/* Card môn học */
+.subject-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin: 20px;
+  padding: 20px;
+  width: 300px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.subject-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.subject-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.subject-card h3 {
+  color: #4a90e2;
+  margin-bottom: 8px;
+}
+
+/* Nút xem chi tiết */
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #4a90e2;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #f5a623;
+}
+
+/* Footer */
+footer {
+  background: #357abd;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+/* Reset cơ bản */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #eaf4fc;
+  color: #333;
+  line-height: 1.6;
+  padding: 0 20px;
+}
+
+header h1 {
+  font-size: 1.8em;
+  margin-bottom: 10px;
+}
+nav a:hover {
+  color: #f5a623;
+}
+
+/* Tiêu đề chương */
+h2 {
+  font-size: 1.4rem;
+  color: #004080;
+  margin-top: 30px;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 6px;
+}
+
+/* Tiêu đề mục */
+h3 {
+  font-size: 1.15rem;
+  color: #333;
+  margin-top: 20px;
+}
+
+/* Ghi chú */
+.note {
+  font-style: italic;
+  color: #555;
+  margin: 12px 0;
+}
+
+/* Khối công thức */
+.block {
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 16px 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.block:hover {
+  transform: scale(1.02);
+}
+
+/* Công thức */
+.formula {
+  font-family: "Courier New", Courier, monospace;
+  background: #f7f7f7;
+  padding: 4px 8px;
+  border-radius: 4px;
+  display: inline-block;
+  margin: 6px 0;
+  color: red;
+  font-weight: bold;
+}
+
+/* Danh sách */
+ul {
+  margin: 0.4em 0 1em 1.2em;
+}
+
+li {
+  margin: 0.3em 0;
+}
+
+.kv {
+  margin-left: 1em;
+}
+
+/* Footer */
+footer {
+  background: #357abd;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  border-radius: 12px 12px 0 0;
+}
+/* Hiệu ứng cuộn */
+.fade-in,
+.slide-up {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.8s ease;
+}
+
+.fade-in.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.slide-up.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+body.dark-mode .block p,
+body.dark-mode .block li,
+body.dark-mode .block h3 {
+  color: #f3eeee;
+}
+
+/* DARK MODE cải tiến */
+body.dark-mode {
+  background: #1e1e1e;
+  color: #f0f0f06e;
+}
+
+/* Header và nav */
+body.dark-mode header {
+  background: #222;
+  color: #f5a623;
+}
+
+body.dark-mode nav a {
+  color: #f0f0f0;
+}
+
+body.dark-mode nav a:hover {
+  color: #f5a623;
+}
+
+/* Khối công thức */
+body.dark-mode .block {
+  background: #2a2a2a;
+  border-color: #444;
+  color: #f0f0f0; /* chữ trong block sáng hơn */
+}
+
+/* Công thức */
+body.dark-mode .formula {
+  background: #333;
+  color: #ff6b81; /* chữ công thức nổi bật */
+}
+
+/* Footer */
+body.dark-mode footer {
+  background: #222;
+  color: #f0f0f0;
+}
+/* Hiệu ứng ban đầu: ẩn và dịch vị trí */
+.fade-in,
+.slide-up,
+.scale-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.8s ease;
+}
+
+/* Khi cuộn tới vị trí hiển thị */
+.fade-in.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.slide-up.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.scale-in {
+  transform: scale(0.8);
+}
+
+.scale-in.active {
+  opacity: 1;
+  transform: scale(1);
+}

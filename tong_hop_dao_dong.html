@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Tổng hợp kiến thức Dao động điều hòa</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; line-height: 1.6; background-color: #fdfdfd; }
+    h2 { color: #2d3436; margin-top: 30px; }
+    table { border-collapse: collapse; width: 100%; margin-top: 10px; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+    th { background-color: #dfe6e9; }
+    pre { background-color: #f1f2f6; padding: 10px; overflow-x: auto; }
+    ul { margin-bottom: 20px; }
+  </style>
+</head>
+<body>
+
+<h1>Tổng hợp kiến thức Dao động điều hòa</h1>
+
+<h2>1. Phương trình dao động</h2>
+<pre>x(t) = A cos(ωt + φ)</pre>
+<ul>
+  <li>x: li độ</li>
+  <li>A: biên độ</li>
+  <li>ω: tần số góc (rad/s)</li>
+  <li>φ: pha ban đầu</li>
+</ul>
+
+<h2>2. Các đại lượng đặc trưng</h2>
+<table>
+<tr><th>Đại lượng</th><th>Công thức</th><th>Đơn vị</th></tr>
+<tr><td>Chu kỳ T</td><td>T = 2π / ω</td><td>s</td></tr>
+<tr><td>Tần số f</td><td>f = 1 / T = ω / 2π</td><td>Hz</td></tr>
+<tr><td>Li độ cực đại</td><td>x<sub>max</sub> = A</td><td>m</td></tr>
+<tr><td>Li độ cực tiểu</td><td>x<sub>min</sub> = -A</td><td>m</td></tr>
+<tr><td>Quỹ đạo</td><td>L = 2A</td><td>m</td></tr>
+<tr><td>Quãng đường trong 1 chu kỳ</td><td>S = 4A</td><td>m</td></tr>
+</table>
+
+<h2>3. Năng lượng trong dao động</h2>
+<ul>
+  <li>Động năng: W<sub>đ</sub> = ½ mω²(A² - x²)</li>
+  <li>Thế năng: W<sub>t</sub> = ½ kx²</li>
+  <li>Cơ năng: W = W<sub>đ</sub> + W<sub>t</sub> = ½ mω²A² = const</li>
+</ul>
+
+<h2>4. Con lắc lò xo</h2>
+<ul>
+  <li>ω = √(k/m)</li>
+  <li>T = 2π√(m/k)</li>
+  <li>F<sub>đh</sub> = -kx</li>
+  <li>F<sub>max</sub> = kA</li>
+  <li>Δl₀ = mg / k (treo thẳng đứng)</li>
+</ul>
+
+<h2>5. Con lắc đơn</h2>
+<ul>
+  <li>ω = √(g / l)</li>
+  <li>T = 2π√(l / g)</li>
+  <li>F = -mg sin α ≈ -mg α</li>
+  <li>Thế năng: W<sub>t</sub> = mgl(1 - cos α)</li>
+  <li>Động năng: W<sub>đ</sub> = ½ mv²</li>
+</ul>
+
+<h2>6. Dao động cùng pha, ngược pha</h2>
+<ul>
+  <li>Cùng pha: x₂ = x₁ + kT</li>
+  <li>Ngược pha: x₂ = x₁ + (2k + 1)T/2</li>
+  <li>Lệch pha π/2: x₂ = x₁ + (2k + 1)T/4</li>
+</ul>
+
+<h2>7. Hệ thức liên hệ động năng</h2>
+<ul>
+  <li>W<sub>đ</sub> = ½ mV² = ½ mω²(A² - x²)</li>
+  <li>A² = x² + V² / ω²</li>
+  <li>v² = ω²(A² - x²)</li>
+  <li>a = -ω²x</li>
+</ul>
+
+<h2>8. Ghép lò xo</h2>
+<ul>
+  <li>Nối tiếp: 1/K<sub>nt</sub> = 1/K₁ + 1/K₂</li>
+  <li>Song song: K<sub>ss</sub> = K₁ + K₂</li>
+  <li>T<sub>nt</sub> = 2π√(m / K<sub>nt</sub>)</li>
+</ul>
+
+<h2>9. Quãng độ trong dao động</h2>
+<ul>
+  <li>S<sub>max</sub> = 2A sin(ωt)</li>
+  <li>S<sub>min</sub> = 2A(1 - cos(ωt))</li>
+</ul>
+
+</body>
+</html>

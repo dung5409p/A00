@@ -1,0 +1,533 @@
+/* ============================
+   RESET & CƠ BẢN
+   ============================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f9ff;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ============================
+   HEADER & NAV
+   ============================ */
+header {
+  background: linear-gradient(90deg, #4a90e2, #357abd);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  margin: 0 15px;
+  font-weight: bold;
+  font-size: 1.1em;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #f5a623;
+}
+
+/* ============================
+   BANNER
+   ============================ */
+.banner {
+  text-align: center;
+  padding: 40px;
+  background: #eaf4fc;
+}
+
+.banner h2 {
+  font-size: 1.8em;
+  margin-bottom: 10px;
+}
+
+.banner p {
+  font-size: 1.2em;
+  margin-bottom: 20px;
+}
+
+.banner img {
+  max-width: 600px;
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* ============================
+   SECTIONS & ARTICLES
+   ============================ */
+section {
+  padding: 30px;
+}
+
+section h2 {
+  font-size: 1.6em;
+  margin-bottom: 20px;
+  color: #357abd;
+}
+
+article {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+article h3 {
+  font-size: 1.3em;
+  margin-bottom: 10px;
+  color: #4a90e2;
+}
+
+article ul {
+  list-style: disc;
+  margin-left: 20px;
+}
+
+article li {
+  margin-bottom: 5px;
+}
+
+/* ============================
+   BUTTONS
+   ============================ */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #4a90e2;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #f5a623;
+}
+
+/* ============================
+   FOOTER
+   ============================ */
+footer {
+  background: #357abd;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+/* ============================
+   TIỆN ÍCH (UTILITY CLASSES)
+   ============================ */
+.text-center {
+  text-align: center;
+}
+.text-right {
+  text-align: right;
+}
+.text-left {
+  text-align: left;
+}
+
+.mt-10 {
+  margin-top: 10px;
+}
+.mt-20 {
+  margin-top: 20px;
+}
+.mt-30 {
+  margin-top: 30px;
+}
+
+.mb-10 {
+  margin-bottom: 10px;
+}
+.mb-20 {
+  margin-bottom: 20px;
+}
+.mb-30 {
+  margin-bottom: 30px;
+}
+
+.p-10 {
+  padding: 10px;
+}
+.p-20 {
+  padding: 20px;
+}
+.p-30 {
+  padding: 30px;
+}
+
+.rounded {
+  border-radius: 10px;
+}
+.shadow {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* ============================
+   MÀU SẮC
+   ============================ */
+.bg-primary {
+  background: #4a90e2;
+  color: white;
+}
+.bg-secondary {
+  background: #f5a623;
+  color: white;
+}
+.bg-light {
+  background: #f5f9ff;
+}
+.bg-dark {
+  background: #333;
+  color: white;
+}
+
+.text-primary {
+  color: #4a90e2;
+}
+.text-secondary {
+  color: #f5a623;
+}
+.text-dark {
+  color: #333;
+}
+.text-light {
+  color: #f5f9ff;
+}
+
+/* ============================
+   ANIMATIONS
+   ============================ */
+.fade-in {
+  animation: fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.slide-up {
+  animation: slideUp 0.8s ease forwards;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.scale-in {
+  animation: scaleIn 0.6s ease forwards;
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+/* ============================
+   GRID & FLEX LAYOUT
+   ============================ */
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* ============================
+   RESPONSIVE DESIGN
+   ============================ */
+@media (max-width: 1200px) {
+  .grid-4 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+  .banner img {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 1.5em;
+  }
+  .btn {
+    padding: 8px 15px;
+    font-size: 0.9em;
+  }
+}
+
+/* ============================
+   HOVER HIỆU ỨNG NÂNG CAO
+   ============================ */
+.hover-zoom img {
+  transition: transform 0.3s ease;
+}
+
+.hover-zoom img:hover {
+  transform: scale(1.1);
+}
+
+.hover-shadow:hover {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.hover-rotate:hover {
+  transform: rotate(3deg);
+}
+
+.hover-bright:hover {
+  filter: brightness(1.2);
+}
+
+/* ============================
+   TIỆN ÍCH MÀU SẮC NÂNG CAO
+   ============================ */
+.bg-gradient-blue {
+  background: linear-gradient(135deg, #4a90e2, #357abd);
+  color: white;
+}
+
+.bg-gradient-orange {
+  background: linear-gradient(135deg, #f5a623, #f39c12);
+  color: white;
+}
+
+.bg-gradient-green {
+  background: linear-gradient(135deg, #2ecc71, #27ae60);
+  color: white;
+}
+
+.bg-gradient-purple {
+  background: linear-gradient(135deg, #9b59b6, #8e44ad);
+  color: white;
+}
+
+.text-glow {
+  text-shadow: 0 0 5px #4a90e2, 0 0 10px #f5a623;
+}
+
+.text-outline {
+  -webkit-text-stroke: 1px #333;
+  color: white;
+}
+
+/* ============================
+   ANIMATIONS NÂNG CAO
+   ============================ */
+.bounce {
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-20px);
+  }
+  60% {
+    transform: translateY(-10px);
+  }
+}
+
+.shake {
+  animation: shake 1s infinite;
+}
+
+@keyframes shake {
+  0% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-5px);
+  }
+  50% {
+    transform: translateX(5px);
+  }
+  75% {
+    transform: translateX(-5px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.pulse {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.rotate {
+  animation: rotate 4s linear infinite;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ============================
+   FORM STYLING
+   ============================ */
+form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+form button {
+  background: #4a90e2;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+form button:hover {
+  background: #f5a623;
+}
+/* Mặc định Light Mode */
+body {
+  background: #f5f9ff;
+  color: #333;
+}
+
+/* Dark Mode */
+body.dark-mode {
+  background: #121212;
+  color: #e0e0e0;
+}
+
+body.dark-mode header {
+  background: #222;
+}
+
+body.dark-mode nav a {
+  color: #e0e0e0;
+}
+
+body.dark-mode article {
+  background: #1e1e1e;
+  color: #e0e0e0;
+}
+
+body.dark-mode footer {
+  background: #222;
+  color: #aaa;
+}

@@ -1,0 +1,92 @@
+nav {
+  margin-top: 10px;
+  text-align: center;
+}
+
+nav a {
+  text-decoration: none; /* Bỏ gạch chân */
+  color: #4a90e2; /* Màu xanh biển */
+  font-weight: bold;
+  margin: 0 20px; /* Tạo khoảng cách ngang giữa các link */
+  font-size: 1.1em;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #f5a623; /* Màu cam khi hover */
+}
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #eaf4fc;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #4a90e2;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  margin: 0 20px;
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+nav a:hover {
+  color: #f5a623;
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 30px;
+}
+
+.subject-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin: 20px;
+  padding: 20px;
+  width: 300px;
+  text-align: center;
+}
+
+.subject-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #4a90e2;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #f5a623;
+}
+
+footer {
+  background: #357abd;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
